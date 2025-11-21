@@ -1,9 +1,0 @@
-The plots refer to the genes ranked by mutational load as follows:
-1. HLA-DRB5
-2. HLA-DRB1
-5. MUC3A
-6. HLA-B
-7. TAS2R19
-10.HLA-DQA1
-
-N.B. missing some as structures could not be retrieved using maftools
